@@ -156,7 +156,7 @@ its end, where the reason is).
 
 ## Licence
 
-Code: AGPL-3.0-or-later or commercial
+Code: AGPL-3.0-or-later
 ([LICENSING.md](https://github.com/maschinenlesbar-org/reisewarnungen-cli/blob/main/LICENSING.md)).
 Data: the travel and safety advice is the Auswärtiges Amt's, under its custom terms of use for the
 open-data interface, with no open licence
