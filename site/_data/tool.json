@@ -1,0 +1,16 @@
+{
+  "repo": "reisewarnungen-cli",
+  "bin": "reisewarnungen",
+  "example": "reisewarnungen countries",
+  "documents": "auswaertiges-amt.de",
+  "de": {
+    "title": "Reise- und Sicherheitshinweise",
+    "by": "Auswärtiges Amt",
+    "text": "`reisewarnungen` listet alle Länder auf, zeigt, für welche es eine Warnung gibt, und gibt den vollständigen Text aus."
+  },
+  "en": {
+    "title": "Travel and safety advice",
+    "by": "Federal Foreign Office",
+    "text": "`reisewarnungen` lists all countries, shows which ones have a warning and returns the full text."
+  }
+}
